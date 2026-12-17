@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "USDT Premium Index: P2P Dollar Premium in 49 Currencies (61 Countries)"
+authors:
+  - name: "gowha.xyz"
+    website: "https://gowha.xyz/"
+version: "2026-12-17"
+date-released: "2026-12-17"
+url: "https://gowha.xyz/"
+license: CC-BY-4.0
+abstract: >-
+  Hourly USDT peer-to-peer prices (Binance P2P and Bybit P2P medians) versus
+  official USD reference rates for 49 currencies covering 61 countries,
+  from 2026-11-28, with the computed parallel-market dollar premium.
+keywords:
+  - usdt
+  - stablecoin
+  - p2p
+  - parallel exchange rate
+  - dollar premium
+  - capital controls
+  - emerging markets
