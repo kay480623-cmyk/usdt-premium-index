@@ -77,6 +77,9 @@ def fmt(v, dp=2):
 
 def main():
     manifest = json.loads(fetch(f"{BASE}/manifest.json"))
+    print(f"manifest: generated {manifest.get('generated_at_utc')}, "
+          f"{manifest.get('currency_count')} currencies, "
+          f"{manifest.get('date_min')}..{manifest.get('date_max')}")
     if manifest.get("currency_count", 0) < 49:
         raise SystemExit(f"manifest currency_count={manifest.get('currency_count')}")
     parsed = {}
