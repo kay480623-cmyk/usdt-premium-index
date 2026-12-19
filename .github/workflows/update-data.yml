@@ -1,0 +1,42 @@
+name: Update USDT premium data
+
+on:
+  schedule:
+    # 17:10 UTC = 23:40 Asia/Rangoon: the MMT day is nearly complete and
+    # the server CSV export (hourly at :55) has just refreshed.
+    - cron: "10 17 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-data.yml"
+      - "scripts/update_data.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch full 49-currency CSV export and refresh README
+        run: python3 scripts/update_data.py
+      - name: Commit if data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          if git diff --cached --quiet; then
+            echo "No data change today."
+          else
+            git commit -m "data: daily USDT premium update $(date -u +%F)"
+            git push
+          fi

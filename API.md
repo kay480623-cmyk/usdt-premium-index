@@ -15,7 +15,8 @@ refreshes hourly (P2P) or slower. Attribution with a link to
 ### `GET /api/v1/usdt-p2p` — USDT P2P premium, 8 major currencies
 
 Live USDT price vs. official USD rate for BDT, BRL, IDR, INR, MXN, NGN, PKR
-and VND. (Full 49-currency history: see the CSVs in [`data/`](data/).)
+and VND. (Full 49-currency history: see the CSV export below and
+[`data/`](data/) in this repo, auto-updated daily.)
 
 ```bash
 curl -s https://gowha.xyz/api/v1/usdt-p2p
@@ -141,10 +142,30 @@ Combined payload of rates, gold and the other feeds below.
 | `GET /api/v1/rice` | Wholesale rice prices, Yangon War Tan market |
 | `GET /api/v1/food` | Yangon retail food prices |
 
+### Full 49-currency CSV export (hourly)
+
+The complete dataset behind this repo, regenerated hourly from the
+collector — all 49 currencies, daily + hourly history:
+
+| URL | Contents |
+|---|---|
+| `GET /data/usdt-premium/manifest.json` | Row counts, date range, currency list, SHA-256 per file |
+| `GET /data/usdt-premium/usdt_premium_daily.csv` | Daily series per currency/source |
+| `GET /data/usdt-premium/usdt_premium_hourly.csv` | Hourly observations |
+| `GET /data/usdt-premium/latest_snapshot.csv` | Latest day per currency/source |
+
+```bash
+curl -s https://gowha.xyz/data/usdt-premium/manifest.json
+curl -sO https://gowha.xyz/data/usdt-premium/usdt_premium_daily.csv
+```
+
+This repo's `data/` directory mirrors these files via a daily GitHub
+Actions job, so either source works; the CSVs here carry git history.
+
 ## Notes
 
 - Response envelope: `{"ok": true, "data": {...}}`.
 - Timestamps are Asia/Rangoon (UTC+6:30) unless an offset is shown.
 - P2P data refreshes hourly (Bybit at :25, Binance at :40); gold twice daily.
-- No SLA on the free tier. For bulk history use the CSVs in this repo;
-  for higher limits or the full 49-currency live feed, open an issue.
+- No SLA on the free tier. For bulk history use the CSV export above or
+  the CSVs in this repo; for higher limits, open an issue.

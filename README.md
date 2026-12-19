@@ -3,10 +3,8 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Data](https://img.shields.io/badge/data-CSV-blue.svg)](data/)
 [![API](https://img.shields.io/badge/API-free%20%2F%20no%20key-green.svg)](API.md)
-<!-- After publishing, replace USER/REPO below to enable star/fork badges:
-[![GitHub stars](https://img.shields.io/github/stars/USER/REPO?style=social)](https://github.com/USER/REPO)
-[![GitHub last commit](https://img.shields.io/github/last-commit/USER/REPO)](https://github.com/USER/REPO/commits)
--->
+[![GitHub stars](https://img.shields.io/github/stars/kay480623-cmyk/usdt-premium-index?style=social)](https://github.com/kay480623-cmyk/usdt-premium-index)
+[![GitHub last commit](https://img.shields.io/github/last-commit/kay480623-cmyk/usdt-premium-index)](https://github.com/kay480623-cmyk/usdt-premium-index/commits)
 
 **How much more than the official exchange rate do people actually pay for a dollar?**
 
@@ -23,52 +21,51 @@ Bybit P2P since **2026-11-28**, published by [gowha.xyz](https://gowha.xyz/).
 premium_pct = (USDT P2P mid price in local currency / official USD rate − 1) × 100
 ```
 
-## Latest snapshot (2026-12-17)
+<!-- AUTO:SNAPSHOT -->
+## Latest snapshot (2026-12-19)
 
-Median premium across all series: **+5.0%**. 34 of 69 currency/source series
-were above +5%, 18 above +10%.
+Median premium across all series: **+5.2%**. 35 of 69 currency/source series were above +5%, 19 above +10%.
 
 | Currency | Country | USDT mid | Official USD | Premium | Source |
 |---|---|---:|---:|---:|---|
-| YER | Yemen | 554.275 | 236.59 | **+134.28%** | Bybit |
-| DZD | Algeria | 274.9625 | 139.95 | **+96.47%** | Binance |
-| LYD | Libya | 12.225 | 6.52 | **+87.41%** | Binance |
-| AOA | Angola | 1,251.18 | 926.13 | **+35.10%** | Binance |
-| MZN | Mozambique | 78.2125 | 63.78 | **+22.62%** | Binance |
-| SYP | Syria | 162.8975 | 134.50 | **+21.11%** | Binance |
-| GNF | Guinea | 10,527.415 | 8,875.79 | **+18.61%** | Binance |
-| NPR | Nepal | 173.0425 | 147.55 | **+17.27%** | Binance |
-| TND | Tunisia | 3.5275 | 3.10 | **+13.82%** | Bybit |
-| VES | Venezuela | 1,064.174 | 939.92 | **+13.22%** | Bybit |
-| INR | India | 103.0175 | 92.21 | **+11.72%** | Binance |
-| NGN | Nigeria | 1,506.3025 | 1,384.67 | **+8.78%** | Bybit |
-| BDT | Bangladesh | 133.25 | 125.03 | **+6.58%** | Binance |
-| PKR | Pakistan | 291.8625 | 276.29 | **+5.64%** | Binance |
-| PHP | Philippines | 64.095 | 64.09 | **+0.01%** | Binance |
-| COP | Colombia | 3,443.8225 | 3,510.14 | **−1.89%** | Binance |
+| YER | Yemen | 558 | 236.18 | **+136.26%** | Bybit |
+| DZD | Algeria | 261.305 | 139.94 | **+86.73%** | Bybit |
+| LYD | Libya | 12.1675 | 6.53 | **+86.21%** | Binance |
+| AOA | Angola | 1,012.5 | 928.81 | **+9.01%** | Bybit |
+| MZN | Mozambique | 77.45 | 63.78 | **+21.43%** | Binance |
+| SYP | Syria | 162.24 | 134.50 | **+20.62%** | Binance |
+| GNF | Guinea | 10,544.9975 | 8,924.95 | **+18.15%** | Binance |
+| NPR | Nepal | 171.5425 | 147.95 | **+15.94%** | Binance |
+| TND | Tunisia | 3.5525 | 3.11 | **+14.17%** | Bybit |
+| VES | Venezuela | 1,095.5122 | 947.40 | **+15.63%** | Bybit |
+| INR | India | 102.0025 | 92.47 | **+10.31%** | Bybit |
+| NGN | Nigeria | 1,503.46 | 1,390.37 | **+8.13%** | Bybit |
+| BDT | Bangladesh | 132.7725 | 124.57 | **+6.59%** | Bybit |
+| PKR | Pakistan | 291.205 | 276.81 | **+5.20%** | Bybit |
+| PHP | Philippines | 64.3475 | 64.16 | **+0.29%** | Bybit |
+| COP | Colombia | 3,402.46 | 3,470.82 | **-1.97%** | Binance |
 
 Full table: [`data/latest_snapshot.csv`](data/latest_snapshot.csv).
 (Sudan/SDG is excluded from this table: its published official rate is stale
-by orders of magnitude, so the computed premium — over +2,200% — measures the
-official rate's staleness more than the market. The raw row is kept in the CSV;
+by orders of magnitude, so the computed premium measures the official
+rate's staleness more than the market. The raw row is kept in the CSV;
 see [Caveats](#caveats).)
+<!-- /AUTO:SNAPSHOT -->
 
 ## What's in this repo
 
+<!-- AUTO:FILES -->
 | File | Rows | Description |
 |---|---:|---|
-| [`data/usdt_premium_daily.csv`](data/usdt_premium_daily.csv) | 1,182 | Daily series per currency **and source**, 2026-11-28 → 2026-12-17 |
-| [`data/usdt_premium_hourly.csv`](data/usdt_premium_hourly.csv) | 26,713 | Hourly observations, same period |
+| [`data/usdt_premium_daily.csv`](data/usdt_premium_daily.csv) | 1,320 | Daily series per currency **and source**, 2026-11-28 → 2026-12-19 |
+| [`data/usdt_premium_hourly.csv`](data/usdt_premium_hourly.csv) | 29,424 | Hourly observations, 2026-11-28 → 2026-12-19 |
 | [`data/latest_snapshot.csv`](data/latest_snapshot.csv) | 69 | Most recent day per currency/source, sorted by premium |
 | [`data/countries.csv`](data/countries.csv) | 49 | Currency → country/region mapping |
 | [`API.md`](API.md) | — | Free live API (no key required) |
 | [`examples/top_premiums.py`](examples/top_premiums.py) | — | Runnable example (Python stdlib only) |
 
-This is a snapshot exported on **2026-12-17** from the live collector that
-powers gowha.xyz. Collection runs hourly and the CSVs are refreshed
-periodically; for real-time values use the [free API](API.md). Coverage grows
-over time — several currencies (e.g. BRL, MXN, IDR, COP, ZAR, LYD, KZT) were
-added during December 2026, so their series start later.
+**Auto-updated daily** by GitHub Actions from the full 49-currency CSV export at [`gowha.xyz/data/usdt-premium/`](https://gowha.xyz/data/usdt-premium/manifest.json); collection runs hourly and the daily file holds each day's latest observation. For real-time values use the [free API](API.md). Coverage grows over time — several currencies (e.g. BRL, MXN, IDR, COP, ZAR, LYD, KZT) were added during December 2026, so their series start later.
+<!-- /AUTO:FILES -->
 
 ### Currencies covered
 
