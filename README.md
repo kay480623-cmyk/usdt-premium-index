@@ -22,28 +22,28 @@ premium_pct = (USDT P2P mid price in local currency / official USD rate − 1) �
 ```
 
 <!-- AUTO:SNAPSHOT -->
-## Latest snapshot (2026-12-19)
+## Latest snapshot (2026-12-20)
 
-Median premium across all series: **+5.3%**. 37 of 69 currency/source series were above +5%, 19 above +10%.
+Median premium across all series: **+5.5%**. 38 of 69 currency/source series were above +5%, 19 above +10%.
 
 | Currency | Country | USDT mid | Official USD | Premium | Source |
 |---|---|---:|---:|---:|---|
-| YER | Yemen | 555.1725 | 236.18 | **+135.06%** | Bybit |
-| DZD | Algeria | 268.68 | 139.94 | **+92.00%** | Bybit |
-| LYD | Libya | 12.1275 | 6.53 | **+85.59%** | Binance |
-| AOA | Angola | 1,020.0275 | 928.81 | **+9.82%** | Bybit |
-| MZN | Mozambique | 77.44 | 63.78 | **+21.41%** | Binance |
-| SYP | Syria | 148.87 | 134.50 | **+10.68%** | Binance |
-| GNF | Guinea | 10,545.83 | 8,924.95 | **+18.16%** | Binance |
-| NPR | Nepal | 166.3675 | 147.95 | **+12.45%** | Bybit |
-| TND | Tunisia | 3.5575 | 3.11 | **+14.33%** | Bybit |
-| VES | Venezuela | 1,100 | 947.40 | **+16.11%** | Bybit |
-| INR | India | 101.835 | 92.47 | **+10.13%** | Bybit |
-| NGN | Nigeria | 1,504.705 | 1,390.37 | **+8.22%** | Bybit |
-| BDT | Bangladesh | 132.6 | 124.57 | **+6.45%** | Bybit |
-| PKR | Pakistan | 291.1075 | 276.81 | **+5.17%** | Bybit |
-| PHP | Philippines | 64.1525 | 64.16 | **-0.01%** | Bybit |
-| COP | Colombia | 3,408.4975 | 3,470.82 | **-1.80%** | Binance |
+| YER | Yemen | 557.2375 | 236.17 | **+135.94%** | Bybit |
+| DZD | Algeria | 270.0975 | 139.93 | **+93.02%** | Bybit |
+| LYD | Libya | 11.9075 | 6.53 | **+82.23%** | Binance |
+| AOA | Angola | 1,036.575 | 926.40 | **+11.89%** | Bybit |
+| MZN | Mozambique | 77.4725 | 63.76 | **+21.51%** | Binance |
+| SYP | Syria | 150.605 | 134.50 | **+11.97%** | Binance |
+| GNF | Guinea | 10,524.4175 | 8,921.74 | **+17.96%** | Binance |
+| NPR | Nepal | 163.875 | 148.27 | **+10.53%** | Bybit |
+| TND | Tunisia | 3.5575 | 3.11 | **+14.28%** | Bybit |
+| VES | Venezuela | 1,096.998 | 947.40 | **+15.79%** | Bybit |
+| INR | India | 101.78 | 92.67 | **+9.83%** | Bybit |
+| NGN | Nigeria | 1,497.74 | 1,390.52 | **+7.71%** | Bybit |
+| BDT | Bangladesh | 132.3725 | 124.61 | **+6.23%** | Bybit |
+| PKR | Pakistan | 292.0375 | 276.68 | **+5.55%** | Bybit |
+| PHP | Philippines | 64.215 | 64.19 | **+0.04%** | Bybit |
+| COP | Colombia | 3,412.0125 | 3,470.08 | **-1.67%** | Binance |
 
 Full table: [`data/latest_snapshot.csv`](data/latest_snapshot.csv).
 (Sudan/SDG is excluded from this table: its published official rate is stale
@@ -57,8 +57,8 @@ see [Caveats](#caveats).)
 <!-- AUTO:FILES -->
 | File | Rows | Description |
 |---|---:|---|
-| [`data/usdt_premium_daily.csv`](data/usdt_premium_daily.csv) | 1,320 | Daily series per currency **and source**, 2026-11-28 → 2026-12-19 |
-| [`data/usdt_premium_hourly.csv`](data/usdt_premium_hourly.csv) | 30,431 | Hourly observations, 2026-11-28 → 2026-12-19 |
+| [`data/usdt_premium_daily.csv`](data/usdt_premium_daily.csv) | 1,389 | Daily series per currency **and source**, 2026-11-28 → 2026-12-20 |
+| [`data/usdt_premium_hourly.csv`](data/usdt_premium_hourly.csv) | 32,081 | Hourly observations, 2026-11-28 → 2026-12-20 |
 | [`data/latest_snapshot.csv`](data/latest_snapshot.csv) | 69 | Most recent day per currency/source, sorted by premium |
 | [`data/countries.csv`](data/countries.csv) | 49 | Currency → country/region mapping |
 | [`API.md`](API.md) | — | Free live API (no key required) |
